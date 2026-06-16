@@ -1,0 +1,38 @@
+
+.mainbox{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+
+.one{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+}
+.two{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+}
+.three{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+}
+.four{
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+}
+.five{
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+}
+.six{
+    width: 100px;
+    height: 100px;
+    background-color: chartreuse;
+}
